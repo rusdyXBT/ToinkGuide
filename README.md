@@ -1,7 +1,7 @@
 # ToinkGuide — Katalog Skill
 
 Katalog skill buat bot Telegram **@ToinkGuide_Bot**.
-Total: **704 skill, 12 kategori** (26 Des 2026).
+Total: **707 skill, 12 kategori** (26 Des 2026).
 
 ## File
 - `katalog.json` — data katalog (sumber kebenaran jumlah skill).
@@ -11,7 +11,7 @@ Kolom: `kategori`, `nama`, `kegunaan`, `github` (link repo sumber asli).
 
 ## Kategori
 - 🛡️ Bug Bounty — 267
-- 🎬 Editor — 140
+- 🎬 Editor — 143
 - 💻 Coder — 84
 - 📱 Social Media — 48
 - ✍️ Naskah — 43
